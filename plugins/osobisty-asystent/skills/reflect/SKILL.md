@@ -217,5 +217,6 @@ Co naniesione (które pliki/sekcje), co zostało w pending, czy zadanie domknię
 - `soul.md` = najwyższy próg (zmiana charakteru tylko na wyraźną prośbę usera).
 - **NIE rusz**: NOW.md (memory-update), biznes.md (fakty o firmie/pracy).
 - **NIE duplikuj** informacji już obecnych w plikach.
+- **Budżet sekcji „Rób” w `persona.md` § 7: 15 kB.** Zmierz sekcję przed propozycjami. Gdy jest większa, nowa wskazówka nie wchodzi jako ADD: propozycja ma typ UPDATE (dopisanie do istniejącego punktu o tym samym temacie) albo REPLACE (zastępuje wskazany punkt). Gdy żaden punkt nie pasuje, propozycja ADD wskazuje w tej samej pozycji punkt do usunięcia albo skrócenia o podobnym rozmiarze. Rozmiar sekcji podaj w pierwszej linii `_reflect-pending.md`.
 - Pokaż diff PRZED każdą edycją.
 - Cleanup: po weekly usuń pliki tymczasowe (`rm -f .claude/tmp/reflect-*.txt`).
